@@ -59,4 +59,3 @@ Source: [Kaggle – Telco Customer Churn](https://www.kaggle.com/datasets/blastc
 
 ## Author
 Harshil Patel – B.E. Computer Engineering, SVIT Vasad
-[LinkedIn link] | [email]
